@@ -1,0 +1,338 @@
+Folder PATH listing for volume OS
+Volume serial number is EC44-95C5
+C:\USERS\AEKAPON\DOWNLOADS\FILES\PORTFOLIO\SRC\ASSETS
+?ƒƒƒcertificates
+≥       .gitkeep
+≥       01-IMG_20260605_151637 2.png
+≥       02-IMG_20260605_151332 2.png
+≥       03-616bd9a8-33f6-4bfb-bc01-24117e8cc4e6 2.png
+≥       04-0676d98e-cc64-4808-8047-fe7b5a2622b0 2.png
+≥       05-7e9ef792-70ed-44dd-8285-c0c193e4579f 2.png
+≥       06-2023_02_04 13_03 Office Lens (2) 2.png
+≥       README.md
+≥       
+?ƒƒƒcovers
+≥       .gitkeep
+≥       34th-stage-play.png
+≥       35th-stage-play.png
+≥       dc-hackathon.png
+≥       dine.png
+≥       dsa-video-series.png
+≥       educational-motion.png
+≥       floral-teller.png
+≥       korat-future-life.png
+≥       lostory.png
+≥       medical-simulation.png
+≥       nong-inn.png
+≥       punrak.png
+≥       README.md
+≥       stardust-game.png
+≥       stardust-startup.png
+≥       stardust-wish.png
+≥       sut-smart-youth.png
+≥       sut-survival-guide.png
+≥       the-last-warning.png
+≥       transmedia.png
+≥       zaowaste.png
+≥       
+?ƒƒƒprofile
+≥       .gitkeep
+≥       01-√Ÿª-me.png
+≥       README.md
+≥       
+?ƒƒƒtools
+≥       .gitkeep
+≥       02-Figma-Light logo.png
+≥       03-Photoshop logo.png
+≥       04-after-effects logo.png
+≥       05-Premiere logo.png
+≥       06-image 33.png
+≥       07-Illustrator logo.png
+≥       08-image 37.png
+≥       09-visual logo.png
+≥       README.md
+≥       
+¿ƒƒƒworks
+    ≥   README.md
+    ≥   
+    ?ƒƒƒ34th-stage-play
+    ≥       .gitkeep
+    ≥       01-34th-sut-anniversary-stage-play-cover.png
+    ≥       02-481514795_1110736274184705_5212790645689924303_n 1.png
+    ≥       03-482082331_1110571077534558_4708069374824884765_n 1-2.png
+    ≥       04-481776269_1110571084201224_1867032853341533434_n 1.png
+    ≥       05-481666884_1110571220867877_196577213950128027_n 1.png
+    ≥       06-481502984_1110571234201209_2364551767130320953_n 1.png
+    ≥       07-481279475_1110571190867880_6588603222159793266_n 1.png
+    ≥       08-481217603_1110571250867874_8019976127881825790_n 1.png
+    ≥       09-481297796_1110571224201210_8503188372019208306_n 1.png
+    ≥       10-481220237_1110571184201214_615787207806523492_n 1.png
+    ≥       11-481944919_1110571214201211_4187671322485800610_n 1.png
+    ≥       12-481334881_1110571227534543_3543299884423302500_n 1.png
+    ≥       13-481465099_1110571080867891_1885508063752535181_n 2.png
+    ≥       14-481465099_1110571080867891_1885508063752535181_n 1.png
+    ≥       15-481465099_1110571080867891_1885508063752535181_n 3.png
+    ≥       16-481465099_1110571080867891_1885508063752535181_n 4.png
+    ≥       17-481666884_1110571304201202_1866452492625868218_n 1.png
+    ≥       18-482128969_1110571074201225_7371909385017577523_n 1.png
+    ≥       19-image 92.png
+    ≥       20-image 93.png
+    ≥       21-480803389_1099715708624822_6295903634336203241_n 1.png
+    ≥       22-480838296_1099271595335900_6290205136997254949_n 1.png
+    ≥       23-481012417_1099271305335929_1508334459827762498_n 1.png
+    ≥       24-480791842_1099715645291495_1574094107514576324_n 1.png
+    ≥       
+    ?ƒƒƒ35th-stage-play
+    ≥       .gitkeep
+    ≥       01-35th-sut-anniversary-stage-play-cover.png
+    ≥       02-494711514_1157660952825570_8936991010292490235_n 1.png
+    ≥       03-493216558_1153319353259730_9058708394533408849_n 1.png
+    ≥       04-494251898_1153319496593049_9017605275765199479_n 1.png
+    ≥       05-493099151_1153319523259713_3453756143860386100_n 1.png
+    ≥       06-481334881_1110571227534543_3543299884423302500_n 1-1.png
+    ≥       07-493013218_1153319396593059_1716961974134390367_n 1.png
+    ≥       08-493843977_1153319473259718_4260792737773395452_n 1.png
+    ≥       09-493159658_1153319356593063_7934127486106377770_n 1.png
+    ≥       10-493453932_1153319479926384_1325236268977534907_n 1.png
+    ≥       11-493755634_1153319489926383_5521483587030775666_n 1.png
+    ≥       12-482082331_1110571077534558_4708069374824884765_n 1-1.png
+    ≥       13-1-2-3 1.png
+    ≥       14-506402543_1184637653461233_680196352592070081_n 1.png
+    ≥       15-5-1-6-1 1.png
+    ≥       16-9-2-1-8 1.png
+    ≥       17-8-1-8-1 1.png
+    ≥       18-5-1-12 1.png
+    ≥       19-12-1-9-2 1.png
+    ≥       20-9 1.png
+    ≥       21-DSC_1721 1.png
+    ≥       22-IMG_20250502_154520 1.png
+    ≥       23-IMG_20250502_154405 1.png
+    ≥       24-Frame 90.png
+    ≥       25-4867333.png
+    ≥       26-image 94.png
+    ≥       27-Vinil- ’Ë·¬°«—¥„® 2 1.png
+    ≥       28-Group 19.png
+    ≥       29-IMG_20240803_183825 1.png
+    ≥       30-IMG_20240803_173721 1.png
+    ≥       31-IMG_20240802_201842 1.png
+    ≥       32-IMG_20240802_224347 1.png
+    ≥       33-482319627_1115193297072336_6787831296982388278_n 1 (1).png
+    ≥       34-482319627_1115193297072336_6787831296982388278_n 1 (2).png
+    ≥       35-484503671_1117340116857654_2163857388292572919_n 1.png
+    ≥       36-484151690_1117339790191020_8105547486554484042_n 1.png
+    ≥       37-484411572_1118376210087378_6604769262751644758_n 1.png
+    ≥       38-482987852_1118377226753943_9122526743778627038_n 1.png
+    ≥       39-484075022_1118377043420628_9189236644776204967_n 1.png
+    ≥       40-482978956_1118377253420607_3936980445638960900_n 1.png
+    ≥       41-482984773_1118377020087297_9067423270694057589_n 1.png
+    ≥       42-484177939_1119030496688616_4835763518803921585_n 1.png
+    ≥       43-484033137_1119030500021949_7009058936429762768_n 1.png
+    ≥       44-480551875_1119030553355277_21364123825647012_n 1.png
+    ≥       45-484181250_1119029930022006_7549301854436471050_n 1.png
+    ≥       46-484032747_1119031236688542_5294642039553677345_n 1.png
+    ≥       47-484178737_1119032103355122_1813175921175753492_n 1.png
+    ≥       
+    ?ƒƒƒdc-hackathon
+    ≥       .gitkeep
+    ≥       01-dc-hackathon-cover.png
+    ≥       02-Frame 77-1.png
+    ≥       03-25 76.png
+    ≥       04- ”‡π“¢Õß Puff Cloudy-¢—Ë«À¡’Ë‚§√“™°√Õ∫ 1.png
+    ≥       05-6 18.png
+    ≥       06-7 3.png
+    ≥       07-8 1.png
+    ≥       08-9 2.png
+    ≥       
+    ?ƒƒƒdine
+    ≥       .gitkeep
+    ≥       01-Dine-mockup.png
+    ≥       02-DINE-Customer Journey Map 2.png
+    ≥       03-wireframe-Dine.png
+    ≥       04-4-Main Food Page (1) 2.png
+    ≥       05-5-Nutritional - Main1 (1) 2.png
+    ≥       06-9-Customize1-Vegetables2 2.png
+    ≥       07-11-Order Status - Main1 3.png
+    ≥       08-13-List-2 2.png
+    ≥       
+    ?ƒƒƒdsa-video-series
+    ≥       .gitkeep
+    ≥       01-ª°§≈‘ª 1.png
+    ≥       02-image 814.png
+    ≥       
+    ?ƒƒƒeducational-motion
+    ≥       .gitkeep
+    ≥       01-educational-motion.png
+    ≥       02-image 84.png
+    ≥       03-5 2.png
+    ≥       04-image 82.png
+    ≥       
+    ?ƒƒƒfloral-teller
+    ≥       .gitkeep
+    ≥       01-floral-teller-cover.png
+    ≥       02-bfaf-cover magazine.png
+    ≥       03-Floral Teller-Magazine2-17 2.png
+    ≥       04-Floral Teller-Magazine2-18 2.png
+    ≥       05-Floral Teller-Magazine2-16 2.png
+    ≥       06-line sticker.png
+    ≥       07-4-Visual Message Design-1 2.png
+    ≥       
+    ?ƒƒƒkorat-future-life
+    ≥       .gitkeep
+    ≥       01-Korat-mockup.png
+    ≥       02-skip up 100% (3) 1.png
+    ≥       03-Map Day-MB 1.png
+    ≥       04-Project2-MB 1.png
+    ≥       05-Gallery 1.png
+    ≥       06-tumnai1 1.png
+    ≥       07-tumnai8 1.png
+    ≥       08-skip up 100% 1.png
+    ≥       09-Group 25.png
+    ≥       10-Frame 92.png
+    ≥       11-Frame 95.png
+    ≥       
+    ?ƒƒƒlostory
+    ≥       .gitkeep
+    ≥       01-LOSTORY-mockup.png
+    ≥       02-Lostory-Final (1) 2.png
+    ≥       03-Stardust-lostory.png
+    ≥       04-Main story-0.1-6 2.png
+    ≥       05-Main story-1.1 2.png
+    ≥       06-Main story-2.6 2.png
+    ≥       07-Main story-16-4 2.png
+    ≥       08-About LOSTORY 2.png
+    ≥       09-Still Waiting2.1 2.png
+    ≥       
+    ?ƒƒƒmedical-simulation
+    ≥       .gitkeep
+    ≥       01-image 83.png
+    ≥       02-medical-simulation.png
+    ≥       03-4 90511065.png
+    ≥       04-image 81.png
+    ≥       
+    ?ƒƒƒnong-inn
+    ≥       .gitkeep
+    ≥       01-πÈÕßÕ‘π∑√Ï ºÈ“‰À¡‚§√“™-°“√ÕÕ°·∫∫ Mascot ·≈– µ‘°‡°Õ√Ï‰≈πÏ.pdf 1 - Copy.png
+    ≥       02-Frame 77.png
+    ≥       03-image 100.png
+    ≥       04-hcl-nongin-cover.png
+    ≥       05-8-Human-Centered Digital Media Production-1 1.png
+    ≥       
+    ?ƒƒƒpunrak
+    ≥       .gitkeep
+    ≥       01-punsak-cover.png
+    ≥       02-502523997_122136858038786065_8796554162403129940_n 1.png
+    ≥       03-495019282_122126095238786065_3903383666561691595_n 1.png
+    ≥       04-494645673_122126091476786065_1486084386231608939_n 1.png
+    ≥       05-494989939_122126091506786065_2774224289420088446_n 1.png
+    ≥       06-494297881_122126095268786065_3665999252776123775_n 1.png
+    ≥       07-495274173_122126091464786065_15368770815900227_n 1.png
+    ≥       08-494928968_122126095322786065_6970055405967759215_n 1.png
+    ≥       09-482082331_1110571077534558_4708069374824884765_n 1.png
+    ≥       10-495314260_122126091494786065_401473106140657364_n 1.png
+    ≥       11-494670287_122126224964786065_6172666774983323854_n 1.png
+    ≥       12-495453021_122127241724786065_8025169465911717452_n 1.png
+    ≥       13-2 576.png
+    ≥       14-17 1.png
+    ≥       15-3 4.png
+    ≥       16-7 2.png
+    ≥       17-32 1.png
+    ≥       18-33 1.png
+    ≥       19-26 1.png
+    ≥       20-29 1.png
+    ≥       21-30 1.png
+    ≥       22-9-Media Management for Social Engagement-1 1.png
+    ≥       
+    ?ƒƒƒstardust-game
+    ≥       .gitkeep
+    ≥       01-visual-novel-game-cover.png
+    ≥       02-516889635_1191635326097129_8296776535952315866_n 2.png
+    ≥       03-516250153_1191635599430435_5112612937432751449_n 2.png
+    ≥       04-image 101.png
+    ≥       05-image 102.png
+    ≥       06-IMG_20260605_151637 2.png
+    ≥       
+    ?ƒƒƒstardust-startup
+    ≥       .gitkeep
+    ≥       01-STARDUST app-mockup.png
+    ≥       02-01 π”‡ πÕ·π«§‘¥.pdf 2.png
+    ≥       03-Stardust-wireframe.png
+    ≥       04-dxfht 3.png
+    ≥       05-Stardustdsw 2.png
+    ≥       06-Stardust_0001_Note-Feeling 2.png
+    ≥       07-Stardust_0002_Notr-Feeling-1 2.png
+    ≥       08-Stardust_0003_Nebura 2.png
+    ≥       09-Stardust_0006_Layer-2 2.png
+    ≥       10-Stardust_0005_Layer-1 2.png
+    ≥       11-Stardustse4754 3.png
+    ≥       12-CERTIFICATE_StartupCamp23-‡Õ°_pages-to-jpg-0001 3.png
+    ≥       
+    ?ƒƒƒstardust-wish
+    ≥       .gitkeep
+    ≥       01-multimedia-cover.png
+    ≥       02-image 58-1.png
+    ≥       03-image 58.png
+    ≥       04-image 61.png
+    ≥       05-image 60.png
+    ≥       06-image 59.png
+    ≥       07-image 64.png
+    ≥       08-image 65.png
+    ≥       09-image 63.png
+    ≥       10-image 63-1.png
+    ≥       11-image 531.png
+    ≥       12-image 541.png
+    ≥       13-image 55.png
+    ≥       14-image 56.png
+    ≥       15-6-Multimedia and Animation Production-1 2.png
+    ≥       
+    ?ƒƒƒsut-smart-youth
+    ≥       .gitkeep
+    ≥       01-sut-smart-youth-cover.png
+    ≥       02-image 791.png
+    ≥       03-image 78.png
+    ≥       04-image 79.png
+    ≥       05-image 761.png
+    ≥       06-image 771.png
+    ≥       
+    ?ƒƒƒsut-survival-guide
+    ≥       .gitkeep
+    ≥       01-image 5.png
+    ≥       02-image 86.png
+    ≥       03-IMG_20250523_175251 1.png
+    ≥       04-image 88.png
+    ≥       05-image 89.png
+    ≥       06-image 90.png
+    ≥       07-image 91.png
+    ≥       
+    ?ƒƒƒthe-last-warning
+    ≥       .gitkeep
+    ≥       01-the-last-warning-cover.png
+    ≥       02-image 70.png
+    ≥       03-image 71.png
+    ≥       04-image 72.png
+    ≥       05-image 73.png
+    ≥       06-image 74.png
+    ≥       07-image 75.png
+    ≥       08-image 76.png
+    ≥       09-image 77.png
+    ≥       10-3D Animation Production-1 2.png
+    ≥       
+    ?ƒƒƒtransmedia
+    ≥       .gitkeep
+    ≥       01-transmedia-cover.png
+    ≥       02-∫√√¬“°“»°Õß∂Ë“¬¿“æ¬πµ√Ï —Èπ‡√◊ËÕß √È ’24-12-2025 -∑Ë«ß∑”πÕß‰√È ’ -¿“æ¬πµ√Ï —Èπ -°Õß -2- 2.png
+    ≥       03-∫√√¬“°“»°Õß∂Ë“¬¿“æ¬πµ√Ï —Èπ‡√◊ËÕß ∑Ë«ß...πÕß‰√È ’ «—π∑’Ë 25-02-2025 -∑Ë«ß∑”πÕß‰√È ’ -letsgofrie -1-2.png
+    ≥       04-image 51.png
+    ≥       05-image 52.png
+    ≥       06-image 53.png
+    ≥       07-image 54.png
+    ≥       08-image 53-1.png
+    ≥       09-image 54-1.png
+    ≥       10-7-Transmedia Production-1 2.png
+    ≥       
+    ¿ƒƒƒzaowaste
+            .gitkeep
+            01-zaowast mockup.png
+            02-12442345.png
+            03-Frame 85.png
+            04-Frame 87.png
+            
