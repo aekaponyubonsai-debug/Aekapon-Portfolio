@@ -559,7 +559,8 @@ export const projects = [
           "10.png",
           "11.png"
         ],
-        "imagesAfterCaption": "ภาพการจัดทำคลิปคอนเทนต์เกี่ยวกับโครงการ"
+        "imagesAfterCaption": "ภาพการจัดทำคลิปคอนเทนต์เกี่ยวกับโครงการ",
+        "imagesAfterHeight": 250
       }
     ],
     "outcomes": [
@@ -878,7 +879,7 @@ export const projects = [
     "index": 7,
     "group": "media",
     "title": "Digital Communication Hackathon",
-    "subtitle": "Digital Communication Hackathon",
+    "subtitle": "ขั่วหมี่โคราชกรอบ",
     "tagline": "Hackathon Leadership: Spearheading a 5-Member Team to Architect a Comprehensive TikTok Marketing Strategy & Packaging Redesign for an OTOP Brand",
     "year": "2024",
     "role": "Team Leader & Growth Strategist / Key Pitcher",
@@ -985,7 +986,7 @@ export const projects = [
             "04.png"
           ],
           "caption": "ภาพการนำเสนอไอเดียคอนเทนต์",
-          "height": 320
+          "height": 250
         },
         {
           "files": [
@@ -995,7 +996,7 @@ export const projects = [
             "08.png"
           ],
           "caption": "ภาพไอเดียการพัฒนาบรรจุภัณฑ์",
-          "height": 300
+          "height": 250
         }
       ]
     }
@@ -1406,7 +1407,8 @@ export const projects = [
             "12.png",
             "13.png"
           ],
-          "caption": "ภาพการเตรียมเวทีสำหรับแสดงละครเวที"
+          "caption": "ภาพการเตรียมเวทีสำหรับแสดงละครเวที",
+          "height": 200
         },
         {
           "files": [
@@ -1464,7 +1466,8 @@ export const projects = [
             "25.png",
             "26.png"
           ],
-          "caption": "บรรยากาศการจัดกิจกรรม Trainee Camp #1"
+          "caption": "บรรยากาศการจัดกิจกรรม Trainee Camp #1",
+          "height": 200
         },
         {
           "files": [
@@ -1614,7 +1617,8 @@ export const projects = [
             "04.png"
           ],
           "perRow": 2,
-          "caption": "ภาพตัวอย่างการวางแผนจัดวางฉาก และวาดจำลองพื้นที่การแสดง"
+          "caption": "ภาพตัวอย่างการวางแผนจัดวางฉาก และวาดจำลองพื้นที่การแสดง",
+          "height": 200
         },
         {
           "files": [
@@ -1633,7 +1637,7 @@ export const projects = [
     "id": "sut-survival-guide",
     "index": 12,
     "group": "media",
-    "title": "SUT Survival Guid ใช้ชีวิตอย่างโปรใน มทส.",
+    "title": "SUT Survival Guid",
     "subtitle": "ใช้ชีวิตอย่างโปรใน มทส.",
     "tagline": "Cross-functional Media Production: Directing and Producing a 9-Minute Institutional Explainer Video Coordinating with 10+ University Divisions",
     "year": "2025",
@@ -1729,7 +1733,8 @@ export const projects = [
             "03.png"
           ],
           "perRow": 2,
-          "caption": "ภาพตัวอย่าง rundown script และบรรยากาศการถ่ายทำ"
+          "caption": "ภาพตัวอย่าง rundown script และบรรยากาศการถ่ายทำ",
+          "height": 200
         },
         {
           "files": [
@@ -1753,7 +1758,7 @@ export const projects = [
     "index": 13,
     "group": "media",
     "title": "โครงการเครือข่ายประชาสัมพันธ์ด้านกิจการนักศึกษา",
-    "subtitle": "โครงการเครือข่ายประชาสัมพันธ์ ด้านกิจการนักศึกษา",
+    "subtitle": "DSA SUT Video Series Campaign",
     "tagline": "Strategic Content Roadmap: Managing a 9-Person Production Team to Orchestrate an 8-Part Departmental Promo Series across DSA SUT Social Channels",
     "year": "2025",
     "role": "Lead Producer & Operations Manager / Director",
@@ -1954,7 +1959,8 @@ export const projects = [
           "file": "02-hero.png"
         }
       ],
-      "sponsors": false
+      "sponsors": false,
+      "heroHeight": 250
     },
     "detailLayout": {
       "productionFlow": [
@@ -1964,7 +1970,8 @@ export const projects = [
             "04.png"
           ],
           "perRow": 2,
-          "caption": "ภาพตัวอย่าง Storyboard และ การทำ Motion Graphic"
+          "caption": "ภาพตัวอย่าง Storyboard และ การทำ Motion Graphic",
+          "height": 200
         }
       ]
     }
@@ -2061,7 +2068,8 @@ export const projects = [
           "file": "02-hero.png"
         }
       ],
-      "sponsors": false
+      "sponsors": false,
+      "heroHeight": 250
     },
     "detailLayout": {
       "productionFlow": [
@@ -2071,7 +2079,8 @@ export const projects = [
             "04.png"
           ],
           "perRow": 2,
-          "caption": "ภาพตัวอย่าง Storyboard และ การทำ Motion Graphic"
+          "caption": "ภาพตัวอย่าง Storyboard และ การทำ Motion Graphic",
+          "height": 200
         }
       ]
     }
@@ -2081,7 +2090,7 @@ export const projects = [
     "index": 16,
     "group": "media",
     "title": "SUT Smart Youth, Smoke-Free Future 2568",
-    "subtitle": "Smoke-Free Future 2568",
+    "subtitle": "SUT Smart Youth",
     "tagline": "Awareness & Engagement: Executing 3P Production Framework to Deliver Multi-Format Media for a University-Wide Anti-Smoking Campaign",
     "year": "2025",
     "role": "Campaign Producer & Motion Graphics Designer",
@@ -2120,18 +2129,6 @@ export const projects = [
       {
         "h": "Call-to-Action (CTA) Integration",
         "t": "ออกแบบจังหวะตอนท้ายของสื่อทั้ง 2 รูปแบบให้จบลงอย่างประทับใจ พร้อมทำหน้าที่เป็นตัวโปรโมทเชื่อมโยงเข้าสู่งานอีเวนต์หลักของมหาวิทยาลัย ด้วยการร้อยเรียงฉากแปะภาพโปสเตอร์งานกิจกรรมรณรงค์อย่างราบรื่น"
-      },
-      {
-        "h": "FEEDBACK & ITERATION: Medical Text Hierarchy",
-        "t": "",
-        "subs": [
-          {
-            "t": "Professors Audit Feedback: ชิ้นงานพาร์ทการเล่าเรื่อง (Narrative & Storytelling) ของทั้ง 2 สื่อผ่านการประเมินจากอาจารย์สายพยาบาลศาสตร์ โดยไม่มีการสั่งแก้ไขบท แต่ตรวจพบจุดที่ต้องปรับปรุงคือข้อมูลทางการแพทย์เรื่องสารพิษยังเด่นไม่พอ"
-          },
-          {
-            "t": "The Iteration (การปรับปรุง UI/Visual): ฉันดำเนินการแก้ไขโดยใช้เทคนิคปรับระบบ Text Hierarchy วางระบบ Font Weight และเน้นข้อความคีย์เวิร์ด (Text Highlights) เรื่องพิษภัยและสารเคมีของบุหรี่และบุหรี่ไฟฟ้าให้มีสีสันและขนาดอักษรที่สะดุดสายตาผู้เข้าชมในงานอีเวนต์มากยิ่งขึ้น"
-          }
-        ]
       }
     ],
     "outcomes": [
@@ -2184,7 +2181,8 @@ export const projects = [
           "file": "02-hero.png"
         }
       ],
-      "sponsors": false
+      "sponsors": false,
+      "heroHeight": 250
     },
     "solutionLabelOverride": "DESIGN SOLUTION: 3P Production & Strategic Storytelling",
     "detailLayout": {
@@ -2195,7 +2193,8 @@ export const projects = [
             "04.png"
           ],
           "perRow": 2,
-          "caption": "ภาพตัวอย่างผลงานจริงฉบับเสร็จไฟนอล (สื่อให้ความรู้และโปรโมทโครงการ)"
+          "caption": "ภาพตัวอย่างผลงานจริงฉบับเสร็จไฟนอล (สื่อให้ความรู้และโปรโมทโครงการ)",
+          "height": 200
         },
         {
           "files": [
@@ -2203,7 +2202,21 @@ export const projects = [
             "06.png"
           ],
           "perRow": 2,
-          "caption": "ภาพตัวอย่างผลงานจริงฉบับเสร็จไฟนอล (สื่อให้ความรู้ สำหรับเปิดในวันกิจกรรม)"
+          "caption": "ภาพตัวอย่างผลงานจริงฉบับเสร็จไฟนอล (สื่อให้ความรู้ สำหรับเปิดในวันกิจกรรม)",
+          "height": 200
+        }
+      ]
+    },
+    "extraSection": {
+      "title": "FEEDBACK & ITERATION: Medical Text Hierarchy",
+      "steps": [
+        {
+          "h": "Professors Audit Feedback",
+          "t": "ชิ้นงานพาร์ทการเล่าเรื่อง (Narrative & Storytelling) ของทั้ง 2 สื่อผ่านการประเมินจากอาจารย์สายพยาบาลศาสตร์ โดยไม่มีการสั่งแก้ไขบท แต่ตรวจพบจุดที่ต้องปรับปรุงคือข้อมูลทางการแพทย์เรื่องสารพิษยังเด่นไม่พอ"
+        },
+        {
+          "h": "The Iteration (การปรับปรุง UI/Visual)",
+          "t": "ฉันดำเนินการแก้ไขโดยใช้เทคนิคปรับระบบ Text Hierarchy วางระบบ Font Weight และเน้นข้อความคีย์เวิร์ด (Text Highlights) เรื่องพิษภัยและสารเคมีของบุหรี่และบุหรี่ไฟฟ้าให้มีสีสันและขนาดอักษรที่สะดุดสายตาผู้เข้าชมในงานอีเวนต์มากยิ่งขึ้น"
         }
       ]
     }
@@ -2341,7 +2354,7 @@ export const projects = [
     "index": 18,
     "group": "media",
     "title": "Multimedia Project",
-    "subtitle": "Multimedia Project — Emotion-Driven 2D Animation Short Film",
+    "subtitle": "Stardust Wish — Emotion-Driven 2D Animation Short Film",
     "tagline": "Intellectual Property Pivot: Translating an Award-Winning Mental Health Concept into an Emotion-Driven 2D Animation Short Film",
     "year": "2024",
     "role": "Creative Director / Concept Artist",
@@ -2428,7 +2441,8 @@ export const projects = [
           "file": "02-hero.png"
         }
       ],
-      "sponsors": false
+      "sponsors": false,
+      "heroHeight": 250
     },
     "solutionLabelOverride": "DESIGN SOLUTION: Multi-Dimensional Execution",
     "detailLayout": {
@@ -2489,7 +2503,7 @@ export const projects = [
     "index": 19,
     "group": "media",
     "title": "Transmedia Project",
-    "subtitle": "Transmedia Narrative Project",
+    "subtitle": "Vibrant in Monochrome",
     "tagline": "Navigating the Mental Landscape: A Transmedia Implementation across Short Film, Teaser, and Podcast to Reflect Depression through Psychology and Music",
     "year": "2024",
     "role": "Lead Videographer & Colorist / Podcast Creator",
@@ -2514,25 +2528,36 @@ export const projects = [
     "research": [],
     "solution": [
       {
-        "h": "Short Film Storytelling",
-        "t": "เล่าเรื่องราวของอดีตนักกีตาร์ที่ประสบอุบัติเหตุจนต้องทิ้งความฝัน ทำให้โลกกลายเป็น \"โลกสีเทา\" จนกระทั่งได้พบกับหญิงสาวที่มีพลังใจสดใสและรักดนตรี ปฏิสัมพันธ์นี้ช่วยเติมสีสันและทำให้เขาฟื้นคืนคุณค่าในสิ่งที่รักอีกครั้ง"
+        "h": "สื่อที่ 1 & 2: Short Film & Teaser (ดนตรี ปฏิสัมพันธ์ และการเปลี่ยนแปลง)",
+        "t": "",
+        "subs": [
+          {
+            "t": "Short Film Storytelling: เล่าเรื่องราวของอดีตนักกีตาร์ที่ประสบอุบัติเหตุจนต้องทิ้งความฝัน ทำให้โลกกลายเป็น \"โลกสีเทา\" จนกระทั่งได้พบกับหญิงสาวที่มีพลังใจสดใสและรักดนตรี ปฏิสัมพันธ์นี้ช่วยเติมสีสันและทำให้เขาฟื้นคืนคุณค่าในสิ่งที่รักอีกครั้ง"
+          },
+          {
+            "t": "Teaser Technical Cue: ออกแบบโครงสร้าง Teaser ให้กระชับและกระตุ้นความรู้สึก (Emotional Hook) เปิดด้วยฉากเล่นดนตรี ➔ อุบัติเหตุ ➔ การตื่นขึ้นมาสบตากับความว่างเปล่า ➔ จบด้วยจอภาพดำและเสียงดนตรีเพื่อทิ้งปริศนาให้ติดตาม"
+          },
+          {
+            "t": "Color Grading & Audio: ใช้ Premiere Pro ในการคุมโทนสีช่วงแรกให้ซีดจาง (Monochrome/Desaturated) เพื่อสะท้อนภาวะจิตใจเฉื่อยชา และค่อย ๆ ปรับเร่งให้สีสันอิ่มตัวสดใสขึ้นเมื่อตัวละครเริ่มเกิดความเปลี่ยนแปลง พร้อมใช้ Adobe Audition ขัดเกลาเสียงดนตรีประกอบให้สมบูรณ์"
+          }
+        ]
       },
       {
-        "h": "Teaser Technical Cue",
-        "t": "ออกแบบโครงสร้าง Teaser ให้กระชับและกระตุ้นความรู้สึก (Emotional Hook) เปิดด้วยฉากเล่นดนตรี ➔ อุบัติเหตุ ➔ การตื่นขึ้นมาสบตากับความว่างเปล่า ➔ จบด้วยจอภาพดำและเสียงดนตรีเพื่อทิ้งปริศนาให้ติดตาม"
-      },
-      {
-        "h": "Color Grading & Audio",
-        "t": "ใช้ Premiere Pro ในการคุมโทนสีช่วงแรกให้ซีดจาง (Monochrome/Desaturated) เพื่อสะท้อนภาวะจิตใจเฉื่อยชา และค่อย ๆ ปรับเร่งให้สีสันอิ่มตัวสดใสขึ้นเมื่อตัวละครเริ่มเกิดความเปลี่ยนแปลง พร้อมใช้ Adobe Audition ขัดเกลาเสียงดนตรีประกอบให้สมบูรณ์"
-      },
-      {
-        "h": "Podcast EP.1 — Solo Execution",
-        "t": "รับผิดชอบผลิต EP.1 \"โลกสีเทา ที่ใครบางคนอาจเคยพบเจอ\" ด้วยตัวเองทั้งหมด โดยหยิบนิยามของโลกสีเทาในมุมมองของผู้จัดรายการและประสบการณ์ส่วนตัวที่เคยขาดเป้าหมายมาถ่ายทอดแบบย่อยง่าย สื่อสารตรงไปตรงมาเพื่อสร้างความเข้าใจในผู้ป่วยโรคซึมเศร้า พร้อมทำ Intro Motion Graphics ทุก EP ด้วย After Effects",
+        "h": "สื่อที่ 3: Podcast EP.1 — \"โลกสีเทา ที่ใครบางคนอาจเคยพบเจอ\"",
+        "t": "",
         "imagesBefore": [
           "08.png",
           "09.png"
         ],
-        "imagesCaption": "ภาพ Intro Podcast และภาพประกอบใน Podcast"
+        "imagesCaption": "ภาพ Intro Podcast และภาพประกอบใน Podcast",
+        "subs": [
+          {
+            "t": "Solo Execution: รับผิดชอบผลิต EP.1 ด้วยตัวเองทั้งหมด โดยหยิบนิยามของโลกสีเทาในมุมมองของผู้จัดรายการและประสบการณ์ส่วนตัวที่เคยขาดเป้าหมายมาถ่ายทอดแบบย่อยง่าย สื่อสารตรงไปตรงมาเพื่อสร้างความเข้าใจในผู้ป่วยโรคซึมเศร้า"
+          },
+          {
+            "t": "Audio & Motion Production: ใช้วิธีอัดเสียงและคลีนเสียงรบกวนผ่าน Adobe Audition พร้อมสร้าง Visual Asset โดยนำภาพวาดลายเส้นจากเพื่อนร่วมทีมมาเปลี่ยนเป็นภาพเคลื่อนไหว (Motion Graphics) ด้วยโปรแกรม After Effects เพื่อทำคลิป Intro ทุก EP ช่วยเพิ่มความน่าติดตามและยกระดับมูลค่าของแบรนด์พอดแคสต์"
+          }
+        ]
       }
     ],
     "outcomes": [
@@ -2631,7 +2656,7 @@ export const projects = [
     "index": 20,
     "group": "media",
     "title": "Visual Message Design Project",
-    "subtitle": "Visual Message Design Project",
+    "subtitle": "Floral Teller Magazine",
     "tagline": "Editorial Direction & Visual Identity: Leading an 8-Person Team to Craft an Emotion-Driven Magazine Inspired by the Untold Stories of Flowers",
     "year": "2024",
     "role": "Creative Team Leader / Art Director",
@@ -2665,8 +2690,20 @@ export const projects = [
     ],
     "solution": [
       {
-        "h": "Cover Art Style Pivot",
-        "t": "The Challenge: ชิ้นงานภาพถ่ายต้นฉบับให้ความรู้สึกแบบ Renaissance Art (คลาสสิก ดาร์ก ดูเป็นศิลปะยุคเก่า) ซึ่งขัดแย้งกับเนื้อหาภายในเล่มที่เป็นโทนสว่างและสดใส; The Solution: ดำเนินการทำ Photo Manipulation & Retouching ผ่าน Photoshop ปรับเปลี่ยนทิศทางแสงและค่าสีจากคลาสสิกยุคเก่า สู่โทนสีพาสเทล (Pastel & Vibrant) ที่มินิมอลและน่ารัก เพื่อสร้าง Visual Harmony ให้หน้าปกเป็นประตูบานแรกที่สะท้อนโทนภาพรวม",
+        "h": "Cover Art Style Pivot (ความท้าทายในการปรับ Mood & Tone หน้าปก)",
+        "t": "",
+        "subs": [
+          {
+            "t": "The Challenge: ชิ้นงานภาพถ่ายต้นฉบับให้ความรู้สึกแบบ Renaissance Art (มีความคลาสสิก ดาร์ก และดูเป็นศิลปะยุคเก่า) ซึ่งขัดแย้งกับเนื้อหาภายในเล่มของเพื่อน ๆ ในทีมที่เป็นโทนสว่างและสดใส"
+          },
+          {
+            "t": "The Solution: ดำเนินการทำ Photo Manipulation & Retouching ผ่านโปรแกรม Photoshop ปรับเปลี่ยนทิศทางแสงและคู่สีจากความคลาสสิกยุคเก่า สู่โทนสีพาสเทล (Pastel & Vibrant) ที่มีความมินิมอลและน่ารัก เพื่อสร้าง Visual Harmony (ความเข้ากันทางสายตา) ให้หน้าปกทำหน้าที่เป็นประตูบานแรกที่สะท้อนโทนภาพรวมของนิตยสารได้อย่างถูกต้อง"
+          }
+        ]
+      },
+      {
+        "h": "Editorial Layout & Grid System (การจัดหน้าคอลัมน์)",
+        "t": "Grid System & Readability: ใช้โปรแกรม InDesign ในการวางโครงสร้าง Grid เพื่อจัดระเบียบเนื้อหา ข้อความ และภาพถ่ายที่ได้จากการลงพื้นที่จริง ในคอลัมน์ \"มนต์เสน่ห์แห่งสวน\" และ \"รังสรรค์บรรยากาศ\" ให้มีความเป็นระเบียบ สวยงาม และลื่นไหลในการกวาดสายตาอ่าน",
         "imagesAfterList": [
           {
             "file": "03.png",
@@ -2683,22 +2720,22 @@ export const projects = [
         ]
       },
       {
-        "h": "Editorial Layout & Grid System",
-        "t": "ใช้โปรแกรม InDesign ในการวางโครงสร้าง Grid เพื่อจัดระเบียบเนื้อหา ข้อความ และภาพถ่ายที่ได้จากการลงพื้นที่จริงในคอลัมน์ \"มนต์เสน่ห์แห่งสวน\" และ \"รังสรรค์บรรยากาศ\" ให้มีความเป็นระเบียบ สวยงาม และลื่นไหลในการกวาดสายตาอ่าน",
+        "h": "Collaborative Concept Development (การร่วมวางแนวคิดตัวละครและสติกเกอร์)",
+        "t": "",
+        "subs": [
+          {
+            "t": "Character Concept: ร่วมกำหนดทิศทางตัวละครให้มีความน่ารัก เข้าถึงง่าย โดยดึงเอกลักษณ์เด่นของดอกไม้แต่ละชนิดมาประยุกต์ใช้เพื่อตอบโจทย์คอนเซปต์ \"เล่าเรื่องจากดอกไม้\""
+          },
+          {
+            "t": "Co-Creation & Brainstorming: นำทีมประสานงานร่วมกับเพื่อน ๆ ในรูปแบบ Co-creation ช่วยกันคิดคำ คีย์เวิร์ด และดีไซน์ท่าทางของตัวละครให้เชื่อมโยงกับอารมณ์และสถานการณ์ต่าง ๆ ในชีวิตประจำวันอย่างเหมาะสม เพื่อให้สอดคล้องกับพฤติกรรมการใช้งานจริงของกลุ่มเป้าหมายนักเรียนนักศึกษา"
+          }
+        ],
         "imagesAfterList": [
           {
             "file": "06.png",
             "caption": "ภาพการออกแบบชุดสติ๊กเกอร์ไลน์"
           }
         ]
-      },
-      {
-        "h": "Collaborative Concept Development",
-        "t": "Character Concept: ร่วมกำหนดทิศทางตัวละครให้น่ารัก เข้าถึงง่าย ดึงเอกลักษณ์เด่นของดอกไม้แต่ละชนิดมาประยุกต์ใช้ตอบโจทย์คอนเซปต์ \"เล่าเรื่องจากดอกไม้\"; Co-Creation & Brainstorming: นำทีมประสานงานในรูปแบบ Co-creation ช่วยกันคิดคำ คีย์เวิร์ด และดีไซน์ท่าทางของตัวละครให้เชื่อมโยงกับอารมณ์และสถานการณ์ในชีวิตประจำวัน"
-      },
-      {
-        "h": "FEEDBACK & ITERATION: Typography Standardization",
-        "t": "ในพาร์ทการออกแบบเลย์เอาต์และภาพถ่ายผ่านเกณฑ์โดยไม่มีการสั่งแก้ไข แต่ในฐานะหัวหน้าทีมตรวจพบปัญหา Inconsistent Typography เนื่องจากสมาชิกแยกกันทำเนื้อหา จึงจัดทำข้อตกลงและวางระบบ Typography System ใหม่ กำหนดให้ทุกคนใช้ฟอนต์เนื้อหา (Body Text) รูปแบบเดียวกัน ขนาดเดียวกัน และจัดวาง Hierarchy หัวข้อให้เป็นมาตรฐานสากล จนนิตยสารเสมือนถูกผลิตจากสำนักพิมพ์เดียวกัน"
       }
     ],
     "outcomes": [
@@ -2795,6 +2832,19 @@ export const projects = [
         "caption": "ภาพสัมฤทธิบัตรการออกแบบทัศนสาร ระดับเหรียญทอง",
         "imgHeight": 440
       }
+    },
+    "extraSection": {
+      "title": "FEEDBACK & ITERATION: Typography Standardization",
+      "steps": [
+        {
+          "h": "Feedback Received",
+          "t": "ในพาร์ทการออกแบบเลย์เอาต์และภาพถ่ายผ่านเกณฑ์การประเมินโดยไม่มีการสั่งแก้ไขในส่วนกราฟิก แต่ในฐานะหัวหน้าทีม ผมได้ตรวจพบปัญหาเรื่อง Inconsistent Typography (ความไม่สม่ำเสมอของฟอนต์) เนื่องจากสมาชิกในทีมแยกกันทำส่วนเนื้อหา ทำให้มีการใช้ Font Family ที่หลากหลายจนขาดความเป็นเอกภาพ (Brand Identity) ของตัวนิตยสาร"
+        },
+        {
+          "h": "The Iteration (การแก้ไขปัญหาโครงสร้าง)",
+          "t": "ผมได้ดำเนินการจัดทำข้อตกลงและวางระบบ Typography System ใหม่ให้กับทีม โดยกำหนดให้ทุกคนเปลี่ยนมาใช้ฟอนต์เนื้อหา (Body Text) ในรูปแบบเดียวกัน ขนาดเดียวกัน และจัดวาง Hierarchy ของหัวข้อให้เป็นมาตรฐานสากล ส่งผลให้นิตยสารรูปเล่มฉบับเต็มมีความลื่นไหลเป็นมืออาชีพเสมือนถูกผลิตออกจากสำนักพิมพ์เดียวกัน"
+        }
+      ]
     }
   }
 ];

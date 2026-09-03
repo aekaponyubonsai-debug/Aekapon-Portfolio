@@ -220,7 +220,10 @@ export default function ProjectDetail() {
       <Link to="/works" className="detail__back">← กลับไปหน้าผลงาน</Link>
 
       {/* HERO — gradient band with text; images straddle the boundary below */}
-      <div className={"detail__herowrap" + heroInkClass + (hero && hero.imagePosition === "side" ? " detail__herowrap--side" : "")}>
+      <div
+        className={"detail__herowrap" + heroInkClass + (hero && hero.imagePosition === "side" ? " detail__herowrap--side" : "")}
+        style={hero && hero.heroHeight ? { "--hero-h": `${hero.heroHeight}px` } : undefined}
+      >
         <div className="detail__heroband" style={heroStyle}>
           <div className="detail__heroinner">
             <header className="detail__hero">
@@ -384,7 +387,7 @@ export default function ProjectDetail() {
               return (
                 <div className="imgrow-wrap" key={"pf" + i}>
                   {multiRow ? (
-                    <div className="imgrow" style={{ "--per-row": per }}>
+                    <div className="imgrow" style={{ "--per-row": per, ...(g.height ? { "--detail-h": `${g.height}px` } : {}) }}>
                       {slots.map((s, j) => (<Figure key={j} slot={s} group={p.group} />))}
                     </div>
                   ) : (
@@ -444,6 +447,14 @@ export default function ProjectDetail() {
                 {!layout && <Gallery slots={galleryImgs} group={p.group} />}
               </>
             )}
+          </section>
+        )}
+
+        {/* extra main section (e.g. FEEDBACK & ITERATION) — own number, before Outcome */}
+        {p.extraSection && (
+          <section className="block">
+            <div className="block__head"><span className="block__no">{no()}</span><h2 className="block__title">{p.extraSection.title}</h2></div>
+            <Steps items={p.extraSection.steps} id={id} group={p.group} />
           </section>
         )}
 
