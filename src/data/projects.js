@@ -2090,7 +2090,7 @@ export const projects = [
     "index": 16,
     "group": "media",
     "title": "SUT Smart Youth, Smoke-Free Future 2568",
-    "subtitle": "SUT Smart Youth",
+    "subtitle": "Smoke-Free Future 2568",
     "tagline": "Awareness & Engagement: Executing 3P Production Framework to Deliver Multi-Format Media for a University-Wide Anti-Smoking Campaign",
     "year": "2025",
     "role": "Campaign Producer & Motion Graphics Designer",
@@ -2354,7 +2354,7 @@ export const projects = [
     "index": 18,
     "group": "media",
     "title": "Multimedia Project",
-    "subtitle": "Stardust Wish — Emotion-Driven 2D Animation Short Film",
+    "subtitle": "Multimedia Project — Emotion-Driven 2D Animation Short Film",
     "tagline": "Intellectual Property Pivot: Translating an Award-Winning Mental Health Concept into an Emotion-Driven 2D Animation Short Film",
     "year": "2024",
     "role": "Creative Director / Concept Artist",
@@ -2846,6 +2846,142 @@ export const projects = [
         }
       ]
     }
+  },
+  {
+    "id": "sut-ams",
+    "index": 0,
+    "sortIndex": -1,
+    "group": "uxui",
+    "title": "SUT-AMS",
+    "subtitle": "ระบบบริหารจัดการครุภัณฑ์ส่วนกิจการนักศึกษา มทส.",
+    "tagline": "Dual-Viewport Asset Management: Leading a 6-Person Team to Digitize Inventory Auditing for 8 Divisions & Thousands of Assets",
+    "year": "2025",
+    "role": "Project Manager & UX Strategist",
+    "award": "",
+    "featured": false,
+    "featuredCaption": "",
+    "blurb": "ระบบดิจิทัลบริหารครุภัณฑ์ 2 ฝั่ง แทนกระดาษ/Excel หัวหน้าทีม 6 คน ออกแบบ Hybrid Search + QR",
+    "thumb": "",
+    "skills": [
+      "Product Management",
+      "UX Strategy",
+      "Dual-Viewport System",
+      "Data-Driven Design"
+    ],
+    "hideMeta": false,
+    "meta": {
+      "Duration": "3 Months (Full Term Project)",
+      "Team Scope": "6 Members (1 PM | 2 UX/UI | 3 Developers)",
+      "My Role": "Project Manager, Stakeholder Interview & UX Direction",
+      "Tech Stack": "React / React Native · MySQL (Cloud) via Prisma ORM"
+    },
+    "hero": {
+      "gradient": [
+        "#EFDFFD",
+        "#FFFFFF"
+      ],
+      "gradientType": "linear",
+      "gradientAngle": "180deg",
+      "ink": "dark",
+      "images": [
+        {
+          "file": "01-hero.png",
+          "bare": true
+        }
+      ],
+      "imagePosition": "side",
+      "sponsors": false
+    },
+    "challengeList": [
+      {
+        "h": "Analog Auditing Bottleneck (มุมมองเจ้าหน้าที่)",
+        "t": "การตรวจนับครุภัณฑ์ประจำปีของ 8 หน่วยงานย่อยยังใช้กระดาษและไฟล์ Excel เดินสำรวจทีละชิ้น ฐานข้อมูลเดิมมีแค่เลขและชื่อครุภัณฑ์ ไม่ระบุตำแหน่งล่าสุด (ของย้ายข้ามหน่วยงานตลอด) และ QR Code เดิมสแกนแล้วขึ้นแค่ตัวเลขดิบ ไม่เชื่อมฐานข้อมูล ทำให้บันทึกคลาดเคลื่อนและออกรายงานยุ่งยาก"
+      },
+      {
+        "h": "Communication Gap (มุมมองนักศึกษา)",
+        "t": "นักศึกษา ชมรม และองค์การนักศึกษาที่ต้องยืมครุภัณฑ์ไปจัดกิจกรรม ไม่สามารถเช็คได้ว่าอุปกรณ์อยู่ตึกไหน ห้องใด และพร้อมใช้งานหรือไม่ ต้องเดินเท้ามาสอบถามเจ้าหน้าที่เอง ถ้าของชำรุดหรือมีคนยืมก็เสียเวลาและกระทบการจัดกิจกรรม"
+      }
+    ],
+    "roleList": [
+      {
+        "h": "Project Manager & Team Lead",
+        "t": "ดูแลภาพรวมงานทั้งหมด บริหารทีม 6 คน ประสานงานและสัมภาษณ์เก็บข้อมูลกับเจ้าหน้าที่ส่วนกิจการนักศึกษาตั้งแต่ต้นจนถึง Feedback พัฒนาระบบ และจัดทำวิดีโอสรุปโปรเจกต์"
+      },
+      {
+        "h": "UX Direction & Review",
+        "t": "ให้คำแนะนำ ตรวจสอบ และปรับปรุงการออกแบบ UI ของระบบร่วมกับทีม UX/UI 2 คน (Mobile App + Website) เพื่อให้ตอบโจทย์ผู้ใช้จริงทั้ง 2 ฝั่ง"
+      }
+    ],
+    "researchTitle": "RESEARCH & ANALYSIS: Field Insights & Objectives",
+    "research": [
+      {
+        "h": "Pain Points from the Field",
+        "t": "จากการลงพื้นที่สัมภาษณ์เจ้าหน้าที่และผู้ใช้จริง พบปัญหาหลักของระบบ analog ปัจจุบัน ดังนี้",
+        "items": [
+          "ไม่มีการระบุตำแหน่งที่ตั้งครุภัณฑ์ (ของย้ายที่บ่อย) ทำให้ตรวจสอบยากและเสียเวลา",
+          "การตรวจสอบยังใช้พิมพ์กระดาษเดินตามหาทีละชิ้นในรอบรายปี เสียเวลามาก",
+          "ไม่มีการบันทึกสถานะครุภัณฑ์ (ปกติ / ชำรุด / จำหน่าย)",
+          "ค้นหาข้อมูลและออกรายงานยุ่งยาก เพราะยังอยู่ในรูป paper และ Excel",
+          "ข้อมูลครุภัณฑ์จำนวนมหาศาล (เก่า+ใหม่) ไม่มีระบบให้เข้าถึง-ค้นหา-จัดการง่าย",
+          "นักศึกษาไม่รู้ว่าครุภัณฑ์อยู่ไหนและใช้อะไรได้บ้าง"
+        ]
+      },
+      {
+        "h": "Project Objectives",
+        "t": "พัฒนา SUT-AMS เข้ามาทดแทนกระดาษและ Excel พร้อมสร้างฐานข้อมูลกลางที่เจ้าหน้าที่อัปเดตสภาพครุภัณฑ์ได้แบบเรียลไทม์ และนักศึกษาสืบค้นสถานะความพร้อมใช้งานได้ด้วยตนเอง"
+      }
+    ],
+    "solutionLabelOverride": "DESIGN SOLUTION: Dual-Viewport System",
+    "solution": [
+      {
+        "h": "Hybrid Asset Search",
+        "t": "เปลี่ยนการค้นหาครุภัณฑ์ให้เป็นฟีล \"แอดไลน์\" มีช่อง Input เดียวที่ยืดหยุ่นสูง — ของใหม่ใช้กล้องมือถือสแกน QR เพื่อดึงรหัสมาค้นหาอัตโนมัติ ของเก่าพิมพ์ชื่อหรือเลขค้นหาด้วยมือได้ทันที"
+      },
+      {
+        "h": "Mobile-First Data Routing",
+        "t": "ออกแบบ UI/UX ให้เจ้าหน้าที่ใช้งานหน้างานผ่านสมาร์ตโฟนได้คล่องตัว จบในเครื่องเดียว ทั้งสแกน ค้นหาตามห้อง และกดเปลี่ยนสถานะสภาพสิ่งของ"
+      },
+      {
+        "h": "Dual-Viewport Interface",
+        "t": "ออกแบบหน้าจอ 2 ฝั่งที่ใช้ฐานข้อมูลก้อนเดียวกันแต่แยกสิทธิ์ชัดเจน — เจ้าหน้าที่อัปเดตข้อมูลหลังบ้านได้ (Admin) ส่วนนักศึกษาส่องดูสถานะหน้าบ้านแบบ Read-Only ได้โดยไม่ต้องล็อกอิน"
+      }
+    ],
+    "detailLayout": {
+      "solutionImages": [
+        {
+          "files": [
+            "02.png",
+            "03.png",
+            "04.png",
+            "05.png"
+          ],
+          "caption": "หน้าจอฝั่งเจ้าหน้าที่ (Admin / Web): Dashboard, ตารางทะเบียนครุภัณฑ์, เพิ่มครุภัณฑ์, ส่งออกรายงาน",
+          "height": 260
+        },
+        {
+          "files": [
+            "06.png",
+            "07.png",
+            "08.png",
+            "09.png"
+          ],
+          "caption": "หน้าจอฝั่งผู้ใช้ (User / Mobile App): Dashboard, ตารางทะเบียน, กล้องสแกน QR, สถานที่จัดเก็บ",
+          "height": 420
+        }
+      ]
+    },
+    "outcomes": [
+      {
+        "big": "8 Divisions",
+        "label": "Unified Digital Registry",
+        "t": "เจ้าหน้าที่ทั้ง 8 หน่วยงานย่อยลดเวลาและความซ้ำซ้อนในการเดินสำรวจครุภัณฑ์ประจำปี จัดการการย้ายที่และบันทึกสถานะได้ทันที ข้อมูลถูกจัดเก็บเป็นชุดเดียว ทำสรุปรายงานส่งงานพัสดุกลางได้สะดวก"
+      },
+      {
+        "big": "Self-Service",
+        "label": "Student Empowerment",
+        "t": "นักศึกษาและชมรมมีช่องทางออนไลน์เช็คสถานะอุปกรณ์ส่วนกลางได้เอง วางแผนจัดกิจกรรมได้สะดวกรวดเร็ว ลดโอกาสยืมของที่ชำรุด และสอดคล้องกับนโยบาย Green University (ลดใช้กระดาษ)"
+      }
+    ]
   }
 ];
 
@@ -2854,7 +2990,7 @@ export const groups = {
   media: { label: "Creative Media", short: "Media" },
 };
 
-export const featuredIds = ["lostory", "korat-future-life", "stardust-startup", "dine"];
+export const featuredIds = ["lostory", "sut-ams", "stardust-startup", "dine"];
 
 // ============================================================
 // ลำดับผลงาน (คำนวณอัตโนมัติ)

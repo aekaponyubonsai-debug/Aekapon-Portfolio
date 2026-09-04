@@ -99,10 +99,10 @@ img { max-width: 100%; display: block; }
 
 .featured { max-width: var(--wrap); margin: 0 auto; padding-inline: var(--gutter); display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
 @media (max-width: 760px) { .featured { grid-template-columns: 1fr; } }
-.fcard { border-radius: var(--radius); overflow: hidden; background: var(--surface); box-shadow: var(--shadow-soft); border: 1px solid var(--line); transition: transform 0.25s ease, box-shadow 0.25s ease; display: flex; flex-direction: column; }
+.fcard { border-radius: var(--radius); overflow: hidden; background: var(--surface); box-shadow: var(--shadow-soft); border: 1px solid var(--line); transition: transform 0.25s ease, box-shadow 0.25s ease; display: flex; flex-direction: column; height: 100%; }
 .fcard:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
-.fcard__thumb { aspect-ratio: 16 / 9; position: relative; }
-.fcard__cap { padding: 1rem 1.25rem 1.15rem; background: var(--bg-soft); display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
+.fcard__thumb { aspect-ratio: 16 / 9; position: relative; flex-shrink: 0; }
+.fcard__cap { padding: 1rem 1.25rem 1.15rem; background: var(--bg-soft); display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex: 1 1 auto; }
 .fcard__cap-main { min-width: 0; }
 .fcard__cap-title { font-weight: 800; color: var(--ink); font-size: 1rem; }
 .fcard__cap-sub { font-size: 0.82rem; color: var(--ink-soft); margin-top: 0.15rem; }
