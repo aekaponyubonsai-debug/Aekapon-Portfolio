@@ -17,3 +17,6 @@
 
 ## Remaining release gates
 No live React browser result has been obtained in this environment (GitHub and Vercel DNS/access blocked). A successful Vercel status is not a visual or usability test. Workflow results, image/interaction failures, reference comparison, font delivery, performance and explicit release approval remain pending. Do not merge main or claim 100%.
+
+## QA Run #1 — infrastructure correction
+Run 47633491215: npm ci and npm run build passed; Playwright package installed; browser install failed because ubuntu-latest resolved to unsupported Ubuntu 26.04 (Playwright 1.55.0). No browser test ran. Pin runner to Ubuntu 24.04. The next run must execute the unchanged 68-case suite; a new run is not a pass. Main remains unchanged.
