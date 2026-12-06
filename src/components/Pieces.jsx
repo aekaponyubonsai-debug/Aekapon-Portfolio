@@ -74,7 +74,8 @@ export function Figure({ slot, group = "uxui", ratio = "16 / 10", caption, hint,
         onClick={src && zoom ? () => lb.open(src, slot.alt || caption) : undefined}
         role={src && zoom ? "button" : undefined}
         tabIndex={src && zoom ? 0 : undefined}
-        onKeyDown={src && zoom ? (e) => { if (e.key === "Enter") lb.open(src, slot.alt || caption); } : undefined}
+        aria-label={src && zoom ? `Enlarge image: ${slot.alt || caption || slot.file || "Project image"}` : undefined}
+        onKeyDown={src && zoom ? (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); lb.open(src, slot.alt || caption); } } : undefined}
       >
         {src ? (
           <img src={src} alt={slot.alt || caption || ""} loading="lazy" style={{ objectFit: fit }} />

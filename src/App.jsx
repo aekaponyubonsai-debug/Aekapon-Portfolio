@@ -6,7 +6,7 @@ import HomeV2 from "./pages/HomeV2.jsx";
 import legacyCss from "./styles/global.css?raw";
 import WorksV2 from "./pages/WorksV2.jsx";
 import AboutV2 from "./pages/AboutV2.jsx";
-import ProjectDetail from "./pages/ProjectDetail.jsx";
+import ProjectDetailV2 from "./pages/ProjectDetailV2.jsx";
 import NotFound from "./pages/NotFound.jsx";
 import { LightboxProvider } from "./components/Lightbox.jsx";
 
@@ -23,6 +23,7 @@ export default function App() {
   if(pathname === "/") return <LightboxProvider><ScrollToTop/><HomeV2/></LightboxProvider>;
   if(pathname === "/works") return <LightboxProvider><ScrollToTop/><WorksV2/></LightboxProvider>;
   if(pathname === "/about") return <LightboxProvider><ScrollToTop/><AboutV2/></LightboxProvider>;
+  if(pathname.startsWith("/work/")) return <><ScrollToTop/><Routes><Route path="/work/:id" element={<ProjectDetailV2/>}/><Route path="*" element={<NotFound/>}/></Routes></>;
   return (
     <LightboxProvider>
       <ScrollToTop />
@@ -30,7 +31,6 @@ export default function App() {
       <Nav />
       <main>
         <Routes>
-          <Route path="/work/:id" element={<ProjectDetail />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
