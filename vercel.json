@@ -1,0 +1,29 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "images": {
+    "sizes": [
+      480,
+      960,
+      1440,
+      1920
+    ],
+    "qualities": [
+      90,
+      95
+    ],
+    "formats": [
+      "image/webp"
+    ],
+    "minimumCacheTTL": 86400,
+    "localPatterns": [
+      {
+        "pathname": "^/assets/.*$",
+        "search": ""
+      },
+      {
+        "pathname": "^/portfolio-v2/.*$",
+        "search": ""
+      }
+    ]
+  }
+}
