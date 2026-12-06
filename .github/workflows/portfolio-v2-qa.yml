@@ -1,0 +1,39 @@
+name: Portfolio V2 browser QA
+on:
+  push:
+    branches: [development/portfolio-v2]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser-qa:
+    # Playwright 1.55 supports Ubuntu 24.04, not the current ubuntu-latest (26.04).
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - run: npm run build
+      - run: pip install playwright==1.55.0
+      - run: python -m playwright install --with-deps chromium
+      - name: Test built website
+        run: |
+          npm run preview -- --host 127.0.0.1 --port 4173 > /tmp/portfolio-v2-preview.log 2>&1 &
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:4173/ >/dev/null && break; sleep 1; done
+          python scripts/portfolio_v2_qa.py
+      - name: Upload QA evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: portfolio-v2-browser-qa
+          path: |
+            qa-results/
+            /tmp/portfolio-v2-preview.log
+          if-no-files-found: warn

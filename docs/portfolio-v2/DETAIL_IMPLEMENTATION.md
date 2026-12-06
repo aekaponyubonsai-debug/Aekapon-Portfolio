@@ -1,0 +1,5 @@
+# Project Detail V1.0 Review 21 — implementation
+
+Source: approved user-returned HTML, SHA-256 d3962fa0f9f6e48668a01b2b93c6c188bc0d1ef0d32ac9469257ed6da34402c5. Review 21 explicitly uses original pinned ProjectDetail.jsx, project records, image layouts and legacy CSS in a shadow root with Silk Editorial detailPatch. Production now uses the same local files with a React portal into an isolated shadow root; no remote JS, Babel, CDN source fetch or Review Index. Existing route IDs match all 21 reference IDs (static check); no project data, project-specific hero/image layout or original asset changes. Shared V2 Header and Footer are connected; local HashRouter prev/next and back links remain. Improved Figure keyboard activation and lightbox focus/scroll restoration.
+
+All 4 page types now have V2 code. Pending: live build/preview status, full browser-based 21-route checks, visual comparison, keyboard/focus, responsive, motion and image-load tests. No claim of visual parity or production readiness. Main unchanged.

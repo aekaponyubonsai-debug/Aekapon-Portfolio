@@ -1,0 +1,20 @@
+/* AEKAPON Portfolio 2.0 — approved Home V4.8 material values.
+   Namespaced until the React migration; does not restyle the legacy app. */
+:root {
+  --v2-ink:#102F46;
+  --v2-muted:#486879;
+  --v2-paper:#F7FCFF;
+  --v2-ice:#DDF4FF;
+  --v2-line:#c7dce6;
+  --v2-blue:#63C7FF;
+  --v2-mint:#A9E8CD;
+  --v2-yellow:#F4E34F;
+  --v2-gutter:clamp(20px,5.4vw,105px);
+  --v2-font-en:Manrope,Arial,sans-serif;
+  --v2-font-th:'Portfolio Thai','Noto Sans Thai',Tahoma,sans-serif;
+  --v2-glass-clear:radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.9),transparent 35%),linear-gradient(180deg,rgba(255,255,255,.82) 0%,rgba(255,255,255,.23) 21%,rgba(218,242,254,.12) 55%,rgba(130,206,244,.30) 93%,rgba(255,255,255,.7) 100%);
+  --v2-glass-blue:radial-gradient(ellipse at 47% 0%,rgba(167,236,255,.68),transparent 40%),linear-gradient(180deg,rgba(65,154,229,.98) 0%,rgba(10,76,166,.95) 20%,rgba(5,67,160,.96) 55%,rgba(6,95,205,.96) 83%,rgba(16,158,231,.94) 100%);
+  --v2-glass-edge:rgba(44,112,158,.66);
+  --v2-glass-clear-depth:inset 0 1px 2px #fff,inset 0 3px 5px rgba(255,255,255,.85),inset 2px 0 5px rgba(83,159,211,.40),inset -2px 0 5px rgba(83,159,211,.32),inset 0 -3px 5px rgba(45,139,200,.32),0 1px 0 rgba(255,255,255,.85),0 5px 10px rgba(27,89,126,.16);
+  --v2-glass-blue-depth:inset 0 1px 1px #d5f7ff,inset 0 3px 5px rgba(130,218,255,.72),inset 2px 0 4px rgba(50,206,255,.65),inset -2px 0 4px rgba(50,206,255,.55),inset 0 -3px 5px rgba(35,220,255,.8),0 0 0 1px rgba(37,173,234,.28),0 6px 13px rgba(12,85,176,.29);
+}

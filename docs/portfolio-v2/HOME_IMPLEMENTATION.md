@@ -1,0 +1,7 @@
+# Home V4.8 implementation checkpoint
+
+Source: approved Home V4.8 HTML, SHA-256 ccc7825b0701eb49cb3ced8f38eca3699913fd82ad3bccb54ad910ab59b10f0f. The Home route now renders native React markup converted from the reference, its complete stylesheet (except embedded font binaries), and its original embedded preview assets. Header and Footer are reusable React components. Silk WebGL / Canvas renderers retain source equations with route lifecycle cleanup, visibility, reduced-motion and static fallback; optical typography retains source pointer equations. Internal links use local HashRouter URLs, section links scroll without replacing the route hash. Native certificate dialog retains focus behavior. Legacy CSS is mounted only on legacy routes; all 21 project records, existing detail pages and original assets are unchanged.
+
+Font identity verified locally: embedded Thai font is Noto Sans Thai, weights 400/500/600 (SIL OFL metadata). This branch loads Manrope and Noto Sans Thai from Google Fonts; no embedded font binaries are redistributed. Exact offline font delivery/metrics and visual comparison remain pending. Embedded reference images are approved previews, not verified matches of repository originals. No screenshot substitution.
+
+Pending: actual Vite build and browser verification (including navigation, dialog, motion fallback, mobile layout), Vercel preview URL, shared shell migration to Work/About/Detail, and visual/accessibility QA. Do not merge to main or claim release readiness.
