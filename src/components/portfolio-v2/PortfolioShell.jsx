@@ -23,7 +23,7 @@ export function PortfolioShell({children,active='home',pageCss='',mountPage}) {
      }
    },{signal});
    const dialog=root.querySelector('#certificate-viewer');let previous=null;
-   root.addEventListener('click',e=>{const button=e.target.closest('button.award-evidence');if(!button||!dialog)return;const photo=button.querySelector('img'),full=dialog.querySelector('img');if(!photo)return;full.src=photo.src;full.alt=photo.alt;dialog.querySelector('h2').textContent=photo.alt;previous=button;dialog.showModal();dialog.querySelector('.certificate-close').focus();},{signal});
+   root.addEventListener('click',e=>{const button=e.target.closest('button.award-evidence');if(!button||!dialog)return;const photo=button.querySelector('img'),full=dialog.querySelector('img');if(!photo)return;full.src=photo.dataset.fullSrc||photo.src;full.alt=photo.alt;dialog.querySelector('h2').textContent=photo.alt;previous=button;dialog.showModal();dialog.querySelector('.certificate-close').focus();},{signal});
    if(dialog){dialog.querySelector('.certificate-close').addEventListener('click',()=>dialog.close(),{signal});dialog.addEventListener('close',()=>previous?.focus(),{signal});dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();},{signal});}
    const dispose=mountSilk(root);const disposePage=mountPage?.(root);
    return()=>{ac.abort();disposePage?.();dispose();document.documentElement.lang=priorLang;};

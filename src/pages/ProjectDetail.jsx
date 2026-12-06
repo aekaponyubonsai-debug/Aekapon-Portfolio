@@ -1,3 +1,4 @@
+import ResponsiveImage from "../components/ResponsiveImage.jsx";
 import { useParams, Link } from "react-router-dom";
 import { projects, groups, displayIndex, totalProjects, neighbors } from "../data/projects.js";
 import { GroupTag, Figure, Gallery, ImageRow, pad } from "../components/Pieces.jsx";
@@ -258,7 +259,7 @@ export default function ProjectDetail() {
             {hero && hero.imagePosition === "side" && (
               <div className="detail__heroside">
                 {heroImgs[0] && heroImgs[0].src ? (
-                  <img className="hero-side-img" src={heroImgs[0].src} alt={p.title} />
+                  <ResponsiveImage className="hero-side-img" src={heroImgs[0].src} alt={p.title} loading="eager" fetchPriority="high" sizes="(max-width: 700px) 94vw, 960px" />
                 ) : (
                   <div className="hero-bare-slot">
                     <span className="thumb__slot-file">{heroImageConfigs[0].file}</span>
@@ -275,7 +276,7 @@ export default function ProjectDetail() {
         <div className={"detail__cover" + (heroBare ? " detail__cover--bare" : "")}>
           {heroBare ? (
             heroImgs[0] && heroImgs[0].src ? (
-              <img className="hero-bare-img" src={heroImgs[0].src} alt={p.title} />
+              <ResponsiveImage className="hero-bare-img" src={heroImgs[0].src} alt={p.title} loading="eager" fetchPriority="high" sizes="(max-width: 700px) 94vw, 960px" />
             ) : (
               <div className="hero-bare-slot">
                 <span className="thumb__slot-file">{heroImageConfigs[0].file}</span>
@@ -315,7 +316,7 @@ export default function ProjectDetail() {
           <div className="sponsors__row" style={hero.sponsorsPerRow ? { gridTemplateColumns: `repeat(${hero.sponsorsPerRow}, 1fr)` } : undefined}>
             {(sponsorList.length ? sponsorList : Array.from({ length: hero.sponsorsPerRow || 6 })).map((src, i) => (
               <div className="sponsors__logo" key={i}>
-                {src ? <img src={src} alt={`sponsor ${i + 1}`} /> : null}
+                {src ? <ResponsiveImage src={src} alt={`sponsor ${i + 1}`} maxWidth={960} sizes="(max-width: 700px) 40vw, 320px" /> : null}
               </div>
             ))}
           </div>
