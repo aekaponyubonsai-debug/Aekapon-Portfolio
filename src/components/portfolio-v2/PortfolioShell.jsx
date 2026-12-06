@@ -2,7 +2,7 @@ import React, {useEffect,useRef} from 'react';
 import {mountSilk} from './silkMotion.js';
 import css from '../../styles/portfolio-v2/home-reference.css?raw';
 
-export function PortfolioShell({children,active='home'}) {
+export function PortfolioShell({children,active='home',pageCss='',mountPage}) {
  const ref=useRef(null);
  useEffect(()=>{
    const root=ref.current, ac=new AbortController(), signal=ac.signal;
@@ -23,10 +23,10 @@ export function PortfolioShell({children,active='home'}) {
    const dialog=root.querySelector('#certificate-viewer');let previous=null;
    root.addEventListener('click',e=>{const button=e.target.closest('button.award-evidence');if(!button||!dialog)return;const photo=button.querySelector('img'),full=dialog.querySelector('img');if(!photo)return;full.src=photo.src;full.alt=photo.alt;dialog.querySelector('h2').textContent=photo.alt;previous=button;dialog.showModal();dialog.querySelector('.certificate-close').focus();},{signal});
    if(dialog){dialog.querySelector('.certificate-close').addEventListener('click',()=>dialog.close(),{signal});dialog.addEventListener('close',()=>previous?.focus(),{signal});dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();},{signal});}
-   const dispose=mountSilk(root);
-   return()=>{ac.abort();dispose();document.documentElement.lang=priorLang;};
- },[]);
- return <div ref={ref} id="top" className="portfolio-v2"><style>{css}</style><a className="skip" href="#main">Skip to content</a><PortfolioHeader active={active}/>{children}<PortfolioFooter/></div>;
+   const dispose=mountSilk(root);const disposePage=mountPage?.(root);
+   return()=>{ac.abort();disposePage?.();dispose();document.documentElement.lang=priorLang;};
+ },[active,mountPage]);
+ return <div ref={ref} id="top" className="portfolio-v2"><style>{css}</style>{pageCss&&<style>{pageCss}</style>}<a className="skip" href="#main">Skip to content</a><PortfolioHeader active={active}/>{children}<PortfolioFooter/></div>;
 }
 
 export function PortfolioHeader({active}){return (<header><div className="wrap nav"><a aria-label="Aekapon home" className="brand" href="#/"><img alt="" src="/portfolio-v2/brand-mark.png" /><svg aria-hidden="true" className="wordmark" viewBox="-4 -764 4370 981" xmlns="http://www.w3.org/2000/svg"><g fill="currentColor" transform="scale(1 -1)"><path d="M11 0H89L197 249H541L648 0H729L411 739H328ZM225 316 370 655 512 316Z" transform="translate(0 0)"></path><path d="M611 249C611 324 601 370 574 418C525 506 430 560 325 560C166 560 42 435 42 276C42 114 169 -13 331 -13C450 -13 557 64 597 180H520C489 105 412 55 329 55C216 55 122 141 116 249ZM118 316C138 421 221 492 325 492C431 492 511 426 537 316Z" transform="translate(722 0)"></path><path d="M63 0H137V113L223 219L405 0H497L270 272L483 547H392L137 215V739H63Z" transform="translate(1354 0)"></path><path d="M620 547H546V450C491 526 425 560 330 560C166 560 42 436 42 272C42 108 167 -13 336 -13C429 -13 487 17 546 96V0H620ZM332 492C453 492 546 398 546 276C546 151 454 55 336 55C212 55 117 152 117 277C117 396 213 492 332 492Z" transform="translate(1838 0)"></path><path d="M63 547V-192H137V94C185 24 259 -13 350 -13C514 -13 640 112 640 272C640 436 515 560 352 560C258 560 184 523 137 453V547ZM349 492C473 492 565 398 565 272C565 149 472 55 350 55C225 55 132 149 132 276C132 397 227 492 349 492Z" transform="translate(2503 0)"></path><path d="M329 560C166 560 42 437 42 277C42 108 165 -13 335 -13C495 -13 613 108 613 272C613 439 494 560 329 560ZM329 492C450 492 538 399 538 271C538 145 452 55 333 55C207 55 117 146 117 275C117 399 208 492 329 492Z" transform="translate(3167 0)"></path><path d="M63 0H137V301C137 362 145 394 166 425C195 467 246 492 304 492C358 492 407 470 437 433C463 399 473 359 473 287V0H547V287C547 379 534 428 499 475C456 530 390 560 313 560C241 560 183 533 137 476V547H63Z" transform="translate(3804 0)"></path></g></svg></a><button aria-controls="navlinks" aria-expanded="false" aria-label="Open navigation" type="button" className="menu"><svg fill="none" height="26" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24" width="26"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button><nav aria-label="Main navigation" id="navlinks"><a aria-current={active === "home" ? "page" : undefined} href="#/">Home</a><a aria-current={active === "work" ? "page" : undefined} href="#/works">Work</a><a aria-current={active === "about" ? "page" : undefined} href="#/about">About</a><a className="contact-link" href="#contact">Contact ↗</a></nav></div></header>);}

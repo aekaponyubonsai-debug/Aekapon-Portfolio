@@ -57,8 +57,8 @@ export function mountSilk(root) {
   }
   for(const el of root.querySelectorAll('.silk-scene'))scene(el);
   // Original V4.8 pointer-responsive optical typography; stop offscreen and on unmount.
-  const hero=root.querySelector('.hero');
-  const words=hero?Array.from(hero.querySelectorAll('.optical-word')):[];
+  const hero=root.querySelector('.hero,.work-entrance');
+  const words=hero?Array.from(hero.querySelectorAll('.optical-word,.work-word--glass,.count-number')):[];
   if(hero&&words.length){
     let visible=true,raf=0,last=0;
     const states=words.map(()=>({x:50,y:38,a:0,tx:50,ty:38,ta:0}));
@@ -69,7 +69,7 @@ export function mountSilk(root) {
     function wake(){if(allowed()&&!raf)raf=requestAnimationFrame(tick);}
     function reset(immediate=false){states.forEach(s=>{s.tx=50;s.ty=38;s.ta=0;if(immediate){s.x=50;s.y=38;s.a=0;}});if(immediate){stop();render();}else wake();}
     function sync(){hero.toggleAttribute('data-typography-paused',!visible||document.hidden);if(!allowed())reset(true);}
-    on(hero,'pointermove',e=>{if(!allowed()||e.pointerType==='touch')return;words.forEach((w,i)=>{const r=w.getBoundingClientRect(),s=states[i];const dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2);s.tx=clamp((e.clientX-r.left)/Math.max(1,r.width)*100,-20,120);s.ty=clamp((e.clientY-r.top)/Math.max(1,r.height)*100,-20,120);s.ta=.23*Math.exp(-((dx/(r.width*.9+160))**2+(dy/(r.height+150))**2));});wake();},{passive:true});
+    on(hero,'pointermove',e=>{if(!allowed()||e.pointerType==='touch')return;words.forEach((w,i)=>{const r=w.getBoundingClientRect(),s=states[i];const dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2);s.tx=clamp((e.clientX-r.left)/Math.max(1,r.width)*100,-20,120);s.ty=clamp((e.clientY-r.top)/Math.max(1,r.height)*100,-20,120);s.ta=(hero.classList.contains('work-entrance')?.19:.23)*Math.exp(-((dx/(r.width*.9+160))**2+(dy/(r.height+150))**2));});wake();},{passive:true});
     on(hero,'pointerleave',()=>reset());on(hero,'pointercancel',()=>reset());
     const io=typeof IntersectionObserver==='undefined'?null:new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;sync();},{threshold:0});io?.observe(hero);
     on(document,'visibilitychange',sync);on(reduced,'change',sync);on(fine,'change',sync);sync();
