@@ -121,3 +121,81 @@ header .nav::before{content:'';position:absolute;inset:7px clamp(8px,2vw,30px);z
 @keyframes optical-flow-v48{0%,100%{background-position:0 0,0 0,0% 50%}50%{background-position:0 0,0 0,100% 50%}}
 @media(prefers-reduced-motion:reduce){.hero h1 .optical-word{animation:none!important;background-position:0 0,0 0,38% 50%;--glint-alpha:0!important;filter:none}}
 @media(forced-colors:active){.hero h1 .optical-word{background:none;color:CanvasText;-webkit-text-fill-color:CanvasText;-webkit-text-stroke:0;filter:none;animation:none!important}}
+
+
+/* V2.1 — same optical-glass title effect as Work V1.3, scoped to Home's four featured projects. */
+.home-project-title{
+  position:relative;
+  display:inline-block;
+  color:inherit;
+  text-decoration:none;
+  transition:transform .24s ease,filter .24s ease,text-shadow .24s ease;
+}
+.home-project-title::after{
+  content:'';
+  position:absolute;
+  left:0;right:0;bottom:-.10em;
+  height:2px;
+  border-radius:999px;
+  background:linear-gradient(90deg,rgba(24,116,190,.95),rgba(83,206,255,.95) 45%,rgba(109,234,255,.92) 72%,rgba(35,220,255,.95) 100%);
+  box-shadow:0 0 0 1px rgba(37,173,234,.15),0 4px 10px rgba(12,85,176,.16);
+  transform:scaleX(.18);
+  transform-origin:left center;
+  opacity:0;
+  transition:transform .28s ease,opacity .28s ease,filter .28s ease;
+}
+@supports ((background-clip:text) or (-webkit-background-clip:text)){
+  @media (hover:hover) and (pointer:fine){
+    :is(.flagship,.project):hover .home-project-title,
+    .home-project-title:hover,
+    :is(.flagship,.project):focus-within .home-project-title{
+      background-image:
+        radial-gradient(ellipse 52% 86% at 50% 10%,rgba(188,244,255,.95),transparent 42%),
+        linear-gradient(180deg,rgba(214,247,255,.92) 0%,rgba(140,226,255,.95) 18%,rgba(43,186,247,.98) 42%,rgba(7,92,192,.98) 76%,rgba(28,211,255,.96) 100%),
+        linear-gradient(90deg,rgba(255,255,255,.28),rgba(255,255,255,0) 34%,rgba(255,255,255,.2) 62%,rgba(255,255,255,0) 100%);
+      background-size:100% 100%,100% 100%,240% 100%;
+      background-position:0 0,0 0,0% 50%;
+      background-repeat:no-repeat;
+      -webkit-background-clip:text;
+      background-clip:text;
+      color:transparent;
+      -webkit-text-fill-color:transparent;
+      -webkit-text-stroke:.35px rgba(10,72,131,.36);
+      text-shadow:none;
+      filter:drop-shadow(0 1px 0 rgba(255,255,255,.78)) drop-shadow(0 6px 14px rgba(15,113,193,.17));
+      transform:translateY(-1px);
+      animation:home-blue-glass-flow 2.4s ease-out 1;
+    }
+    :is(.flagship,.project):hover .home-project-title::after,
+    .home-project-title:hover::after,
+    :is(.flagship,.project):focus-within .home-project-title::after{
+      transform:scaleX(1);
+      opacity:1;
+      filter:brightness(1.05);
+    }
+  }
+}
+@keyframes home-blue-glass-flow{
+  0%{background-position:0 0,0 0,0% 50%}
+  100%{background-position:0 0,0 0,100% 50%}
+}
+@media (hover:none),(pointer:coarse){
+  :is(.flagship,.project):active .home-project-title{transform:translateY(-1px)}
+  :is(.flagship,.project):active .home-project-title::after{transform:scaleX(1);opacity:.9}
+}
+@media (prefers-reduced-motion:reduce){
+  :is(.flagship,.project):hover .home-project-title,
+  .home-project-title:hover,
+  :is(.flagship,.project):focus-within .home-project-title{animation:none!important;transform:none}
+  :is(.flagship,.project):hover .home-project-title::after,
+  .home-project-title:hover::after,
+  :is(.flagship,.project):focus-within .home-project-title::after{transform:scaleX(1)}
+}
+
+/* Fallback and keyboard focus work even without background-clip or a hover pointer. */
+@supports not ((background-clip:text) or (-webkit-background-clip:text)){
+ @media(hover:hover) and (pointer:fine){:is(.flagship,.project):hover .home-project-title{color:#12528f;}}
+}
+:is(.flagship,.project):focus-within .home-project-title{color:#12528f;}
+:is(.flagship,.project):focus-within .home-project-title::after{opacity:1;transform:scaleX(1);}
+@media(forced-colors:active){.home-project-title{color:LinkText!important;background:none!important;-webkit-text-fill-color:LinkText!important;filter:none!important;-webkit-text-stroke:0!important;}.home-project-title::after{background:LinkText;box-shadow:none;}}
