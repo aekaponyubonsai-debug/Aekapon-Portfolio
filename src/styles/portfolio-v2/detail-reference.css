@@ -642,8 +642,7 @@ img { max-width: 100%; display: block; }
 
 /* link button under an image group (e.g. Watch Screening) */
 .imgrow__link { text-align: center; margin-top: 0.75rem; }
-.imgrow__link .detail__link--pdf { background: var(--brand); color: #fff; }
-.imgrow__link .detail__link--pdf:hover { background: var(--brand-deep); }
+/* Image-row action colors are defined by the V2 Optical Glass rules below. */
 
 
 /* Silk Editorial V1.0: no image or content layout rules modified. */
@@ -656,15 +655,25 @@ button,input,select{font-family:inherit}
 .detail__back,.detail__link,.btn,.lightbox__close,.thumb__zoom,.pn{border:1px solid var(--glass-edge);border-radius:999px;background:var(--glass-clear);background-color:#f3fbff;color:#102F46;box-shadow:var(--glass-clear-depth);backdrop-filter:blur(9px) saturate(135%);-webkit-backdrop-filter:blur(9px) saturate(135%);transition:transform .22s cubic-bezier(.2,.75,.25,1),box-shadow .22s,border-color .22s,filter .22s;cursor:pointer;}
 .detail__back{align-items:center;min-height:44px;max-width:calc(100% - 2*var(--gutter));margin:1.25rem max(var(--gutter),calc((100% - var(--wrap))/2 + var(--gutter))) 1.25rem;padding:8px 17px;font-family:var(--thai);line-height:1.45;gap:.5rem;white-space:normal}
 .detail__link,.btn{min-height:44px;padding:9px 18px;font-weight:600;line-height:1.35;max-width:100%;white-space:normal;overflow-wrap:anywhere}
-.detail__link--web,.detail__link--facebook,.btn{background:var(--glass-blue);background-color:#084da8;color:#fff;border:1px solid #07559e;box-shadow:var(--glass-blue-depth);text-shadow:0 1px 2px #05336980;}
+/* Primary action materials are unified at the end of this stylesheet. */
 .detail__link--pdf{background:var(--glass-clear);background-color:#f3fbff;color:#102F46;}
 .lightbox__close{z-index:210;width:44px;height:44px;display:grid;place-items:center;color:#102F46}
 .thumb__zoom{color:#102F46;pointer-events:none;}
 .pn{border-radius:20px;padding:12px 18px;min-width:0;overflow-wrap:anywhere;max-width:46%}.pn__label{color:#486879}.pn__title{color:#102F46}
-@media(hover:hover) and (pointer:fine){.detail__back:hover,.detail__link:hover,.lightbox__close:hover,.pn:hover:hover{background:var(--glass-clear);background-color:#d8f1ff;border-color:#2682b5;box-shadow:var(--glass-clear-depth),0 5px 14px #2b9bce30;transform:translateY(-2px);color:#102F46}.detail__back:hover{gap:.5rem}.detail__link--web:hover,.detail__link--facebook:hover,.btn:hover{background:var(--glass-blue);background-color:#084da8;color:white;border-color:#137dc3;box-shadow:var(--glass-blue-depth),0 5px 18px #1689d74d;filter:brightness(1.08);transform:translateY(-2px)}.pn:hover .pn__title{color:#146eaa}}
-.detail__back:focus-visible,.detail__link:focus-visible,.btn:focus-visible,.pn:focus-visible,.lightbox__close:focus-visible,.thumb--zoom:focus-visible:focus-visible{outline:3px solid #1477ad;outline-offset:4px}
+@media(hover:hover) and (pointer:fine){.detail__back:hover,.detail__link:hover,.lightbox__close:hover,.pn:hover{background:var(--glass-clear);background-color:#d8f1ff;border-color:#2682b5;box-shadow:var(--glass-clear-depth),0 5px 14px #2b9bce30;transform:translateY(-2px);color:#102F46}.detail__back:hover{gap:.5rem}.pn:hover .pn__title{color:#146eaa}}
+.detail__back:focus-visible,.detail__link:focus-visible,.btn:focus-visible,.pn:focus-visible,.lightbox__close:focus-visible,.thumb--zoom:focus-visible{outline:3px solid #1477ad;outline-offset:4px}
 @media(prefers-reduced-motion:reduce){.detail__back,.detail__link,.btn,.pn,.lightbox__close{transition:none!important;transform:none!important}}
 @media(max-width:500px){.pn{padding:10px 12px}.pn__title{font-size:.95rem}}
 
 /* Local host accessibility; retain original per-project layouts. */
 :host{min-width:0} :host([hidden]){display:none!important}
+
+/* V2.1 — Primary CTA: match Home's approved blue Optical Glass in every case study. */
+:is(.detail__link--web,.detail__link--facebook,.btn,.imgrow__link .detail__link--pdf){background:var(--glass-blue);background-color:#084da8;color:#fff;border:1px solid #07559e;box-shadow:var(--glass-blue-depth);text-shadow:0 1px 2px #05336980;font-weight:700;filter:none;}
+:is(.detail__link--web,.detail__link--facebook,.btn,.imgrow__link .detail__link--pdf) :is(span,svg){color:inherit;text-shadow:inherit;}
+@media(hover:hover) and (pointer:fine){:is(.detail__link--web,.detail__link--facebook,.btn,.imgrow__link .detail__link--pdf):hover{background:var(--glass-blue);background-color:#084da8;color:#fff;border-color:#137dc3;box-shadow:var(--glass-blue-depth),0 5px 18px #1689d74d;filter:brightness(1.08);transform:translateY(-2px);}}
+:is(.detail__link--web,.detail__link--facebook,.btn,.imgrow__link .detail__link--pdf):focus-visible{color:#fff;outline:3px solid #1477ad;outline-offset:4px;}
+:is(.detail__link--web,.detail__link--facebook,.btn,.imgrow__link .detail__link--pdf):active{color:#fff;transform:translateY(0) scale(.98);filter:brightness(.96);}
+@media(hover:none),(pointer:coarse){:is(.detail__link--web,.detail__link--facebook,.btn,.imgrow__link .detail__link--pdf):hover{background:var(--glass-blue);background-color:#084da8;color:#fff;border-color:#07559e;box-shadow:var(--glass-blue-depth);transform:none;}}
+@media(prefers-reduced-motion:reduce){:is(.detail__link--web,.detail__link--facebook,.btn,.imgrow__link .detail__link--pdf){transition:none!important;transform:none!important;}}
+@media(forced-colors:active){:is(.detail__link--web,.detail__link--facebook,.btn,.imgrow__link .detail__link--pdf),:is(.detail__link--web,.detail__link--facebook,.btn,.imgrow__link .detail__link--pdf):hover,:is(.detail__link--web,.detail__link--facebook,.btn,.imgrow__link .detail__link--pdf):focus-visible{background:ButtonFace;color:ButtonText;border:1px solid ButtonText;box-shadow:none;text-shadow:none;filter:none;}}

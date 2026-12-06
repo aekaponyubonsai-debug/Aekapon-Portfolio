@@ -121,6 +121,60 @@ with sync_playwright() as p:
         open_route(page,"/","main .hero")
         page.wait_for_function("""()=>{const s=document.querySelector('.hero .silk-scene');return ['webgl','canvas'].includes(s?.dataset.engine)&&Number(s.dataset.frames)>1}""",timeout=15000)
     check("Silk motion frames",motion)
+    # V2.1: verify the exact blue material and white text for every applicable detail CTA.
+    # Compare to the already approved Home button, not a hard-coded screenshot.
+    def primary_style(locator):
+        return locator.evaluate("""el=>{const s=getComputedStyle(el);return {color:s.color,image:s.backgroundImage,background:s.backgroundColor,border:s.borderColor,shadow:s.boxShadow,filter:s.filter}}""")
+    open_route(page,"/","main .hero")
+    reference=page.locator(".flagship .button")
+    reference.scroll_into_view_if_needed()
+    page.mouse.move(1,1);page.wait_for_timeout(350)
+    normal=primary_style(reference)
+    reference.hover();page.wait_for_timeout(350)
+    hovered=primary_style(reference)
+    require(normal["color"]=="rgb(255, 255, 255)" and hovered["color"]=="rgb(255, 255, 255)","Home reference CTA must remain white")
+    cta_selector="#detail-host :is(.detail__link--web,.detail__link--facebook,.btn,.imgrow__link .detail__link--pdf)"
+    counts={}
+    for id in IDS:
+        def cta_test(id=id):
+            open_route(page,"/work/"+id,"#detail-host .detail__title")
+            buttons=page.locator(cta_selector)
+            counts[id]=buttons.count()
+            for i in range(buttons.count()):
+                button=buttons.nth(i)
+                button.scroll_into_view_if_needed()
+                page.mouse.move(1,1);page.wait_for_timeout(350)
+                actual=primary_style(button)
+                for k in ("color","image","background","border","shadow"):
+                    require(actual[k]==normal[k],f"{id} CTA {i} normal {k}: {actual[k]} != {normal[k]}")
+                button.hover();page.wait_for_timeout(350)
+                actual=primary_style(button)
+                for k in ("color","image","background","border","shadow","filter"):
+                    require(actual[k]==hovered[k],f"{id} CTA {i} hover {k}: {actual[k]} != {hovered[k]}")
+                for child in button.locator("span,svg").all():
+                    require(child.evaluate("el=>getComputedStyle(el).color")=="rgb(255, 255, 255)","CTA child text must stay white")
+                if i==0:
+                    page.screenshot(path=str(OUT/(id+"-cta-hover.png")))
+        check("Blue CTA states "+id,cta_test)
+    check("Primary CTA coverage",lambda:require(sum(counts.values())>0,"No primary CTA was tested"))
+    print(json.dumps({"primary_ctas_per_project":counts,"total":sum(counts.values())}))
+    # Verify all four Home titles react to pointer hover like Work V1.3.
+    open_route(page,"/works","#work-collection")
+    work_item=page.locator(".work-item").first
+    work_item.hover();page.wait_for_timeout(350)
+    expected=work_item.locator(".work-copy h3 a").evaluate("el=>getComputedStyle(el).backgroundImage")
+    for title in ["SUT-AMS","LOSTORY","STARDUST","DINE"]:
+        def title_test(title=title):
+            open_route(page,"/","#work")
+            text=page.locator(".home-project-title").filter(has_text=re.compile("^"+re.escape(title)+"$"))
+            require(text.count()==1,"Expected one title")
+            text.scroll_into_view_if_needed();page.mouse.move(1,1);page.wait_for_timeout(350)
+            require(text.evaluate("el=>getComputedStyle(el).backgroundImage")=="none","Title must retain normal styling")
+            text.hover();page.wait_for_timeout(350)
+            require(text.evaluate("el=>getComputedStyle(el).backgroundImage")==expected,"Hover material differs from Work")
+            require(text.evaluate("el=>getComputedStyle(el,'::after').opacity")=="1","Hover underline not visible")
+            page.screenshot(path=str(OUT/("home-"+title+"-hover.png")))
+        check("Home project title hover "+title,title_test)
     browser.close()
 summary={"base":BASE,"projects":len(IDS),"passed":sum(r["status"]=="pass" for r in results),"failed":sum(r["status"]=="fail" for r in results),"results":results}
 (OUT/"summary.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2))
