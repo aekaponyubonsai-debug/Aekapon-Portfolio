@@ -1,3 +1,4 @@
+import ResponsiveImage from "./ResponsiveImage.jsx";
 import { Link } from "react-router-dom";
 import { groups } from "../data/projects.js";
 import { resolveCard } from "../data/resolveImages.js";
@@ -18,7 +19,7 @@ export function Thumb({ src, group, alt, label }) {
   return (
     <div className={`thumb thumb--${group}`}>
       {src ? (
-        <img src={src} alt={alt || ""} loading="lazy" />
+        <ResponsiveImage src={src} alt={alt || ""} loading="lazy" sizes="(max-width: 700px) 94vw, 960px" />
       ) : (
         <span className="thumb__ph">{label || "Preview"}</span>
       )}
@@ -78,7 +79,7 @@ export function Figure({ slot, group = "uxui", ratio = "16 / 10", caption, hint,
         onKeyDown={src && zoom ? (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); lb.open(src, slot.alt || caption); } } : undefined}
       >
         {src ? (
-          <img src={src} alt={slot.alt || caption || ""} loading="lazy" style={{ objectFit: fit }} />
+          <ResponsiveImage src={src} alt={slot.alt || caption || ""} loading="lazy" style={{ objectFit: fit }} sizes="(max-width: 700px) 94vw, 960px" />
         ) : (
           <span className="thumb__slot">
             <span className="thumb__slot-file">{(slot && slot.file) || "image"}</span>
@@ -101,7 +102,7 @@ export function Gallery({ slots = [], group = "uxui" }) {
     <div className="gallery">
       {slots.map((s, i) => (
         <div className="gallery__item thumb" key={i} style={{ aspectRatio: "9 / 16" }}>
-          {s.src ? <img src={s.src} alt={s.alt || ""} loading="lazy" /> : <span className="thumb__ph">{s.file}</span>}
+          {s.src ? <ResponsiveImage src={s.src} alt={s.alt || ""} loading="lazy" sizes="(max-width: 700px) 94vw, 960px" /> : <span className="thumb__ph">{s.file}</span>}
         </div>
       ))}
     </div>
