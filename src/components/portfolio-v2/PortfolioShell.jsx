@@ -16,8 +16,10 @@ export function PortfolioShell({children,active='home',pageCss='',mountPage}) {
      if(nav.contains(a))close();
      const href=a.getAttribute('href');
      if(href?.startsWith('#')&&!href.startsWith('#/')){
-       const target=root.querySelector('[id="'+href.slice(1)+'"]');
-       if(target){e.preventDefault();target.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});if(a.classList.contains('skip'))target.focus({preventScroll:true});}
+       const id=href.slice(1);
+       const target=id===root.id?root:document.getElementById(id);
+       if(id==='top'){e.preventDefault();window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});return;}
+       if(target&&root.contains(target)){e.preventDefault();target.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});if(a.classList.contains('skip'))target.focus({preventScroll:true});}
      }
    },{signal});
    const dialog=root.querySelector('#certificate-viewer');let previous=null;

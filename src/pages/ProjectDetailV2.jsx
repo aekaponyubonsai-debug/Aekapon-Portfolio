@@ -1,6 +1,7 @@
-import React, {useLayoutEffect,useState,useRef,useEffect} from 'react';
+import React, {useLayoutEffect,useState,useRef} from 'react';
 import {createPortal} from 'react-dom';
-import {useParams, useLocation} from 'react-router-dom';
+import {useParams} from 'react-router-dom';
+import NotFoundV2 from './NotFoundV2.jsx';
 import {PortfolioShell} from '../components/portfolio-v2/PortfolioShell.jsx';
 import {LightboxProvider} from '../components/Lightbox.jsx';
 import {projects} from '../data/projects.js';
@@ -22,13 +23,7 @@ function CaseStudyHost({id}) {
  return <div id="detail-host" ref={ref}>{mount&&createPortal(<LightboxProvider key={id}><ProjectDetail/></LightboxProvider>,mount)}</div>;
 }
 export default function ProjectDetailV2(){
- const {id}=useParams(),{pathname}=useLocation();
- useEffect(()=>{
-  const previous=document.title;
-  const project=projects.find(p=>p.id===id);
-  document.title=project?project.title+' — Aekapon | Silk Editorial V1.0':'Project not found — Aekapon';
-  window.scrollTo({top:0,behavior:'instant'});
-  return()=>{document.title=previous;};
- },[id,pathname]);
+ const {id}=useParams();
+ if(!projects.some(p=>p.id===id))return <NotFoundV2/>;
  return <PortfolioShell active="work"><main id="main" tabIndex={-1}><CaseStudyHost id={id}/></main></PortfolioShell>;
 }
